@@ -1,0 +1,8 @@
+{
+  "short_name": "FIT-IN",
+  "name": "FIT-IN Fitness Blog",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0b6b4f",
+  "background_color": "#ffffff"
+}
